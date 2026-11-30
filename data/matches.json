@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:39:23.092731+00:00",
+  "updated_at": "2026-11-30T16:50:14.414409+00:00",
   "matches": [
     {
       "id": 561973,
@@ -145,28 +145,6 @@
       "away_goals": 4
     },
     {
-      "id": 560652,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Leeds United FC",
-      "away": "Coventry City FC",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "FINISHED",
-      "home_goals": 3,
-      "away_goals": 0
-    },
-    {
-      "id": 561970,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Birmingham City FC",
-      "away": "Bolton Wanderers FC",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "FINISHED",
-      "home_goals": 2,
-      "away_goals": 4
-    },
-    {
       "id": 561965,
       "competition": "ELC",
       "league": "Championship",
@@ -198,6 +176,28 @@
       "status": "FINISHED",
       "home_goals": 0,
       "away_goals": 1
+    },
+    {
+      "id": 560652,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Coventry City FC",
+      "kickoff": "2026-11-28T15:00:00Z",
+      "status": "FINISHED",
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "id": 561970,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Birmingham City FC",
+      "away": "Bolton Wanderers FC",
+      "kickoff": "2026-11-28T15:00:00Z",
+      "status": "FINISHED",
+      "home_goals": 2,
+      "away_goals": 4
     },
     {
       "id": 564767,
@@ -321,17 +321,6 @@
       "away_goals": 2
     },
     {
-      "id": 559620,
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "OGC Nice",
-      "away": "ES Troyes AC",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
-      "home_goals": 4,
-      "away_goals": 1
-    },
-    {
       "id": 559613,
       "competition": "FL1",
       "league": "Ligue 1",
@@ -341,6 +330,17 @@
       "status": "FINISHED",
       "home_goals": 1,
       "away_goals": 3
+    },
+    {
+      "id": 559620,
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "OGC Nice",
+      "away": "ES Troyes AC",
+      "kickoff": "2026-11-28T19:45:00Z",
+      "status": "FINISHED",
+      "home_goals": 4,
+      "away_goals": 1
     },
     {
       "id": 559617,
@@ -530,17 +530,6 @@
       "away_goals": 2
     },
     {
-      "id": 560657,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "AFC Bournemouth",
-      "kickoff": "2026-11-29T14:05:00Z",
-      "status": "FINISHED",
-      "home_goals": 1,
-      "away_goals": 2
-    },
-    {
       "id": 560660,
       "competition": "PL",
       "league": "Premier League",
@@ -549,6 +538,17 @@
       "kickoff": "2026-11-29T14:05:00Z",
       "status": "FINISHED",
       "home_goals": 0,
+      "away_goals": 2
+    },
+    {
+      "id": 560657,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "AFC Bournemouth",
+      "kickoff": "2026-11-29T14:05:00Z",
+      "status": "FINISHED",
+      "home_goals": 1,
       "away_goals": 2
     },
     {
@@ -1036,17 +1036,6 @@
       "away_goals": null
     },
     {
-      "id": 555117,
-      "competition": "BSA",
-      "league": "Campeonato Brasileiro Série A",
-      "home": "Clube do Remo",
-      "away": "SC Corinthians Paulista",
-      "kickoff": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 555113,
       "competition": "BSA",
       "league": "Campeonato Brasileiro Série A",
@@ -1085,6 +1074,17 @@
       "league": "Campeonato Brasileiro Série A",
       "home": "EC Bahia",
       "away": "CA Mineiro",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 555117,
+      "competition": "BSA",
+      "league": "Campeonato Brasileiro Série A",
+      "home": "Clube do Remo",
+      "away": "SC Corinthians Paulista",
       "kickoff": "2026-12-03T00:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -1773,22 +1773,22 @@
       "away_goals": null
     },
     {
-      "id": 567366,
+      "id": 567371,
       "competition": "PPL",
       "league": "Primeira Liga",
-      "home": "CF Estrela da Amadora",
-      "away": "Gil Vicente FC",
+      "home": "Rio Ave FC",
+      "away": "Casa Pia AC",
       "kickoff": "2026-12-06T15:30:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 567371,
+      "id": 567366,
       "competition": "PPL",
       "league": "Primeira Liga",
-      "home": "Rio Ave FC",
-      "away": "Casa Pia AC",
+      "home": "CF Estrela da Amadora",
+      "away": "Gil Vicente FC",
       "kickoff": "2026-12-06T15:30:00Z",
       "status": "TIMED",
       "home_goals": null,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:50:14.414409+00:00",
+  "updated_at": "2026-11-30T23:30:13.100281+00:00",
   "matches": [
     {
       "id": 561973,
@@ -57,17 +57,6 @@
       "away_goals": 0
     },
     {
-      "id": 565866,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "1. FC Köln",
-      "away": "SV 07 Elversberg",
-      "kickoff": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
-      "home_goals": 5,
-      "away_goals": 0
-    },
-    {
       "id": 565868,
       "competition": "BL1",
       "league": "Bundesliga",
@@ -77,6 +66,17 @@
       "status": "FINISHED",
       "home_goals": 8,
       "away_goals": 1
+    },
+    {
+      "id": 565866,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "1. FC Köln",
+      "away": "SV 07 Elversberg",
+      "kickoff": "2026-11-28T14:30:00Z",
+      "status": "FINISHED",
+      "home_goals": 5,
+      "away_goals": 0
     },
     {
       "id": 565867,
@@ -98,17 +98,6 @@
       "kickoff": "2026-11-28T14:30:00Z",
       "status": "FINISHED",
       "home_goals": 0,
-      "away_goals": 0
-    },
-    {
-      "id": 561974,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "West Ham United FC",
-      "away": "Stoke City FC",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "FINISHED",
-      "home_goals": 1,
       "away_goals": 0
     },
     {
@@ -143,6 +132,17 @@
       "status": "FINISHED",
       "home_goals": 0,
       "away_goals": 4
+    },
+    {
+      "id": 561974,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "West Ham United FC",
+      "away": "Stoke City FC",
+      "kickoff": "2026-11-28T15:00:00Z",
+      "status": "FINISHED",
+      "home_goals": 1,
+      "away_goals": 0
     },
     {
       "id": 561965,
@@ -508,17 +508,6 @@
       "away_goals": 2
     },
     {
-      "id": 558509,
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "US Sassuolo Calcio",
-      "away": "SSC Napoli",
-      "kickoff": "2026-11-29T14:00:00Z",
-      "status": "FINISHED",
-      "home_goals": 0,
-      "away_goals": 0
-    },
-    {
       "id": 559619,
       "competition": "FL1",
       "league": "Ligue 1",
@@ -528,6 +517,17 @@
       "status": "FINISHED",
       "home_goals": 0,
       "away_goals": 2
+    },
+    {
+      "id": 558509,
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli",
+      "kickoff": "2026-11-29T14:00:00Z",
+      "status": "FINISHED",
+      "home_goals": 0,
+      "away_goals": 0
     },
     {
       "id": 560660,
@@ -811,9 +811,9 @@
       "home": "US Lecce",
       "away": "Atalanta BC",
       "kickoff": "2026-11-30T17:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
+      "status": "FINISHED",
+      "home_goals": 1,
+      "away_goals": 2
     },
     {
       "id": 558510,
@@ -822,9 +822,9 @@
       "home": "Cagliari Calcio",
       "away": "AC Milan",
       "kickoff": "2026-11-30T19:45:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
+      "status": "FINISHED",
+      "home_goals": 0,
+      "away_goals": 1
     },
     {
       "id": 564763,
@@ -833,9 +833,9 @@
       "home": "RCD Espanyol de Barcelona",
       "away": "Getafe CF",
       "kickoff": "2026-11-30T20:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
+      "status": "FINISHED",
+      "home_goals": 0,
+      "away_goals": 0
     },
     {
       "id": 567359,
@@ -844,9 +844,9 @@
       "home": "Casa Pia AC",
       "away": "Sporting Clube de Braga",
       "kickoff": "2026-11-30T20:15:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
+      "status": "FINISHED",
+      "home_goals": 1,
+      "away_goals": 1
     },
     {
       "id": 567360,
@@ -855,9 +855,9 @@
       "home": "Sport Lisboa e Benfica",
       "away": "FC Famalicão",
       "kickoff": "2026-11-30T20:15:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
+      "status": "FINISHED",
+      "home_goals": 4,
+      "away_goals": 0
     },
     {
       "id": 560668,
@@ -893,17 +893,6 @@
       "away_goals": null
     },
     {
-      "id": 560663,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Sunderland AFC",
-      "kickoff": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560669,
       "competition": "PL",
       "league": "Premier League",
@@ -920,6 +909,17 @@
       "league": "Premier League",
       "home": "Chelsea FC",
       "away": "Crystal Palace FC",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560663,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Sunderland AFC",
       "kickoff": "2026-12-02T19:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -1124,22 +1124,22 @@
       "away_goals": null
     },
     {
-      "id": 558502,
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "Bologna FC 1909",
-      "away": "AS Roma",
+      "id": 559609,
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
       "kickoff": "2026-12-04T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 559609,
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain FC",
+      "id": 558502,
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "AS Roma",
       "kickoff": "2026-12-04T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -1179,17 +1179,6 @@
       "away_goals": null
     },
     {
-      "id": 561984,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Watford FC",
-      "away": "Millwall FC",
-      "kickoff": "2026-12-05T12:30:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560676,
       "competition": "PL",
       "league": "Premier League",
@@ -1206,6 +1195,17 @@
       "league": "Championship",
       "home": "Middlesbrough FC",
       "away": "Derby County FC",
+      "kickoff": "2026-12-05T12:30:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 561984,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Watford FC",
+      "away": "Millwall FC",
       "kickoff": "2026-12-05T12:30:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -1256,17 +1256,6 @@
       "away_goals": null
     },
     {
-      "id": 565877,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "kickoff": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 565883,
       "competition": "BL1",
       "league": "Bundesliga",
@@ -1311,12 +1300,12 @@
       "away_goals": null
     },
     {
-      "id": 560678,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "AFC Bournemouth",
-      "away": "Hull City AFC",
-      "kickoff": "2026-12-05T15:00:00Z",
+      "id": 565877,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "kickoff": "2026-12-05T14:30:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
@@ -1377,11 +1366,11 @@
       "away_goals": null
     },
     {
-      "id": 560673,
+      "id": 560678,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Manchester United FC",
-      "away": "Coventry City FC",
+      "home": "AFC Bournemouth",
+      "away": "Hull City AFC",
       "kickoff": "2026-12-05T15:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -1417,6 +1406,17 @@
       "away": "Birmingham City FC",
       "kickoff": "2026-12-05T15:00:00Z",
       "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560673,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
@@ -1542,17 +1542,6 @@
       "away_goals": null
     },
     {
-      "id": 559605,
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Racing Club de Lens",
-      "away": "Le Havre AC",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 559611,
       "competition": "FL1",
       "league": "Ligue 1",
@@ -1575,11 +1564,11 @@
       "away_goals": null
     },
     {
-      "id": 559610,
+      "id": 559605,
       "competition": "FL1",
       "league": "Ligue 1",
-      "home": "RC Strasbourg Alsace",
-      "away": "FC Lorient",
+      "home": "Racing Club de Lens",
+      "away": "Le Havre AC",
       "kickoff": "2026-12-05T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -1591,6 +1580,17 @@
       "league": "Ligue 1",
       "home": "AS Monaco FC",
       "away": "Angers SCO",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 559610,
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "RC Strasbourg Alsace",
+      "away": "FC Lorient",
       "kickoff": "2026-12-05T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,

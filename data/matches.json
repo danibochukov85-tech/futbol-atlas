@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:42:46.518312+00:00",
+  "updated_at": "2026-12-02T19:13:05.046954+00:00",
   "matches": [
     {
       "id": 558516,
@@ -74,9 +74,9 @@
       "home": "Real Sociedad de Fútbol",
       "away": "Real Madrid CF",
       "kickoff": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
+      "status": "IN_PLAY",
+      "home_goals": 0,
+      "away_goals": 0
     },
     {
       "id": 560664,
@@ -453,6 +453,17 @@
       "away_goals": null
     },
     {
+      "id": 565881,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "TSG 1899 Hoffenheim",
+      "kickoff": "2026-12-05T14:30:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 565877,
       "competition": "BL1",
       "league": "Bundesliga",
@@ -491,17 +502,6 @@
       "league": "Bundesliga",
       "home": "1. FC Union Berlin",
       "away": "Hamburger SV",
-      "kickoff": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 565881,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "TSG 1899 Hoffenheim",
       "kickoff": "2026-12-05T14:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -739,22 +739,22 @@
       "away_goals": null
     },
     {
-      "id": 559605,
+      "id": 559611,
       "competition": "FL1",
       "league": "Ligue 1",
-      "home": "Racing Club de Lens",
-      "away": "Le Havre AC",
+      "home": "Paris FC",
+      "away": "Le Mans FC",
       "kickoff": "2026-12-05T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 559611,
+      "id": 559605,
       "competition": "FL1",
       "league": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Le Mans FC",
+      "home": "Racing Club de Lens",
+      "away": "Le Havre AC",
       "kickoff": "2026-12-05T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -1300,6 +1300,17 @@
       "away_goals": null
     },
     {
+      "id": 575418,
+      "competition": "CL",
+      "league": "UEFA Champions League",
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 575420,
       "competition": "CL",
       "league": "UEFA Champions League",
@@ -1329,17 +1340,6 @@
       "away": "Middlesbrough FC",
       "kickoff": "2026-12-08T20:00:00Z",
       "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 575418,
-      "competition": "CL",
-      "league": "UEFA Champions League",
-      "home": "SSC Napoli",
-      "away": "Club Brugge KV",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     }

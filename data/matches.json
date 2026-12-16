@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:39:55.119936+00:00",
+  "updated_at": "2026-12-16T18:54:04.320459+00:00",
   "matches": [
     {
       "id": 558497,
@@ -244,17 +244,6 @@
       "away_goals": null
     },
     {
-      "id": 560698,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City FC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 562020,
       "competition": "ELC",
       "league": "Championship",
@@ -299,13 +288,13 @@
       "away_goals": null
     },
     {
-      "id": 562015,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Norwich City FC",
-      "away": "Wolverhampton Wanderers FC",
+      "id": 560698,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
       "kickoff": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
@@ -337,6 +326,17 @@
       "league": "Championship",
       "home": "Wrexham AFC",
       "away": "Queens Park Rangers FC",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562015,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Norwich City FC",
+      "away": "Wolverhampton Wanderers FC",
       "kickoff": "2026-12-19T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -530,17 +530,6 @@
       "away_goals": null
     },
     {
-      "id": 558488,
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560694,
       "competition": "PL",
       "league": "Premier League",
@@ -552,11 +541,11 @@
       "away_goals": null
     },
     {
-      "id": 560693,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
+      "id": 558488,
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "AC Monza",
       "kickoff": "2026-12-20T14:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -579,6 +568,17 @@
       "league": "Premier League",
       "home": "Sunderland AFC",
       "away": "Crystal Palace FC",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560693,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
       "kickoff": "2026-12-20T14:00:00Z",
       "status": "TIMED",
       "home_goals": null,

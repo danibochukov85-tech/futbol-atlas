@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:11:52.236419+00:00",
+  "updated_at": "2026-12-17T18:32:34.285869+00:00",
   "matches": [
     {
       "id": 558482,
@@ -101,17 +101,6 @@
       "away_goals": null
     },
     {
-      "id": 562023,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Swansea City AFC",
-      "away": "Preston North End FC",
-      "kickoff": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560695,
       "competition": "PL",
       "league": "Premier League",
@@ -119,6 +108,17 @@
       "away": "Newcastle United FC",
       "kickoff": "2026-12-19T12:30:00Z",
       "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562023,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Swansea City AFC",
+      "away": "Preston North End FC",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
     },
@@ -189,28 +189,6 @@
       "away_goals": null
     },
     {
-      "id": 562018,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Derby County FC",
-      "away": "Lincoln City FC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 560696,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Manchester City FC",
-      "away": "Hull City AFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560692,
       "competition": "PL",
       "league": "Premier League",
@@ -238,6 +216,28 @@
       "league": "Premier League",
       "home": "AFC Bournemouth",
       "away": "Coventry City FC",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562018,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Derby County FC",
+      "away": "Lincoln City FC",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560696,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
       "kickoff": "2026-12-19T15:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -332,22 +332,22 @@
       "away_goals": null
     },
     {
-      "id": 565898,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
+      "id": 564792,
+      "competition": "PD",
+      "league": "Primera Division",
+      "home": "CA Osasuna",
+      "away": "Villarreal CF",
       "kickoff": "2026-12-19T17:30:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 564792,
-      "competition": "PD",
-      "league": "Primera Division",
-      "home": "CA Osasuna",
-      "away": "Villarreal CF",
+      "id": 565898,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
       "kickoff": "2026-12-19T17:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -497,17 +497,6 @@
       "away_goals": null
     },
     {
-      "id": 558488,
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560697,
       "competition": "PL",
       "league": "Premier League",
@@ -524,6 +513,17 @@
       "league": "Premier League",
       "home": "Brighton & Hove Albion FC",
       "away": "Ipswich Town FC",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 558488,
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "AC Monza",
       "kickoff": "2026-12-20T14:00:00Z",
       "status": "TIMED",
       "home_goals": null,

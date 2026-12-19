@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:25:25.615472+00:00",
+  "updated_at": "2026-12-19T22:58:37.329494+00:00",
   "matches": [
     {
       "id": 558482,
@@ -79,6 +79,17 @@
       "away_goals": 1
     },
     {
+      "id": 562022,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Birmingham City FC",
+      "away": "West Ham United FC",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "status": "FINISHED",
+      "home_goals": 0,
+      "away_goals": 2
+    },
+    {
       "id": 562014,
       "competition": "ELC",
       "league": "Championship",
@@ -112,17 +123,6 @@
       "away_goals": 1
     },
     {
-      "id": 562022,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Birmingham City FC",
-      "away": "West Ham United FC",
-      "kickoff": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "home_goals": 0,
-      "away_goals": 2
-    },
-    {
       "id": 564797,
       "competition": "PD",
       "league": "Primera Division",
@@ -143,17 +143,6 @@
       "status": "FINISHED",
       "home_goals": 4,
       "away_goals": 1
-    },
-    {
-      "id": 565899,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC Köln",
-      "kickoff": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "home_goals": 2,
-      "away_goals": 2
     },
     {
       "id": 565895,
@@ -178,6 +167,17 @@
       "away_goals": 2
     },
     {
+      "id": 565899,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Köln",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "status": "FINISHED",
+      "home_goals": 2,
+      "away_goals": 2
+    },
+    {
       "id": 565896,
       "competition": "BL1",
       "league": "Bundesliga",
@@ -187,6 +187,17 @@
       "status": "FINISHED",
       "home_goals": 4,
       "away_goals": 1
+    },
+    {
+      "id": 562017,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Burnley FC",
+      "away": "Stoke City FC",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "status": "FINISHED",
+      "home_goals": 3,
+      "away_goals": 3
     },
     {
       "id": 562013,
@@ -220,17 +231,6 @@
       "status": "FINISHED",
       "home_goals": 3,
       "away_goals": 1
-    },
-    {
-      "id": 562017,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Burnley FC",
-      "away": "Stoke City FC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "home_goals": 3,
-      "away_goals": 3
     },
     {
       "id": 562018,
@@ -415,7 +415,7 @@
       "home": "FC Arouca",
       "away": "Casa Pia AC",
       "kickoff": "2026-12-19T20:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home_goals": 1,
       "away_goals": 1
     },
@@ -706,22 +706,22 @@
       "away_goals": null
     },
     {
-      "id": 560701,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
+      "id": 564788,
+      "competition": "PD",
+      "league": "Primera Division",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
       "kickoff": "2026-12-21T20:00:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 564788,
-      "competition": "PD",
-      "league": "Primera Division",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompié",
+      "id": 560701,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
       "kickoff": "2026-12-21T20:00:00Z",
       "status": "TIMED",
       "home_goals": null,

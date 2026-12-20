@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:51:37.276104+00:00",
+  "updated_at": "2026-12-20T06:47:26.815129+00:00",
   "matches": [
     {
       "id": 558482,
@@ -145,6 +145,17 @@
       "away_goals": 1
     },
     {
+      "id": 565901,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "status": "FINISHED",
+      "home_goals": 3,
+      "away_goals": 2
+    },
+    {
       "id": 565899,
       "competition": "BL1",
       "league": "Bundesliga",
@@ -165,17 +176,6 @@
       "status": "FINISHED",
       "home_goals": 1,
       "away_goals": 1
-    },
-    {
-      "id": 565901,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "kickoff": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "home_goals": 3,
-      "away_goals": 2
     },
     {
       "id": 565896,
@@ -794,6 +794,17 @@
       "away_goals": null
     },
     {
+      "id": 562031,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 562027,
       "competition": "ELC",
       "league": "Championship",
@@ -860,13 +871,13 @@
       "away_goals": null
     },
     {
-      "id": 562031,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Queens Park Rangers FC",
-      "away": "Bristol City FC",
+      "id": 560709,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
@@ -933,17 +944,6 @@
       "away": "Swansea City AFC",
       "kickoff": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 560709,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:25:40.163567+00:00",
+  "updated_at": "2026-12-21T01:59:57.353928+00:00",
   "matches": [
     {
       "id": 562016,
@@ -277,17 +277,6 @@
       "away_goals": 1
     },
     {
-      "id": 565898,
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "kickoff": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "home_goals": 2,
-      "away_goals": 0
-    },
-    {
       "id": 564792,
       "competition": "PD",
       "league": "Primera Division",
@@ -297,6 +286,17 @@
       "status": "FINISHED",
       "home_goals": 1,
       "away_goals": 3
+    },
+    {
+      "id": 565898,
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "home_goals": 2,
+      "away_goals": 0
     },
     {
       "id": 558793,
@@ -805,17 +805,6 @@
       "away_goals": null
     },
     {
-      "id": 562036,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Charlton Athletic FC",
-      "away": "Southampton FC",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 562032,
       "competition": "ELC",
       "league": "Championship",
@@ -889,6 +878,17 @@
       "away": "Brentford FC",
       "kickoff": "2026-12-26T15:00:00Z",
       "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562036,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
     },

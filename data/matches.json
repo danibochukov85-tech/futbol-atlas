@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:53:59.412210+00:00",
+  "updated_at": "2026-12-22T13:12:25.545971+00:00",
   "matches": [
     {
       "id": 558798,
@@ -90,17 +90,6 @@
       "away_goals": 0
     },
     {
-      "id": 560694,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "home_goals": 2,
-      "away_goals": 1
-    },
-    {
       "id": 558488,
       "competition": "SA",
       "league": "Serie A",
@@ -110,6 +99,17 @@
       "status": "FINISHED",
       "home_goals": 1,
       "away_goals": 2
+    },
+    {
+      "id": 560694,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "status": "FINISHED",
+      "home_goals": 2,
+      "away_goals": 1
     },
     {
       "id": 565897,

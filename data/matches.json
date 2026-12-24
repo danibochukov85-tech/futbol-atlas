@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:36:40.446283+00:00",
+  "updated_at": "2026-12-24T20:23:03.151893+00:00",
   "matches": [
     {
       "id": 567384,
@@ -53,6 +53,17 @@
       "away": "Middlesbrough FC",
       "kickoff": "2026-12-26T12:30:00Z",
       "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560711,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
@@ -134,13 +145,13 @@
       "away_goals": null
     },
     {
-      "id": 560711,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
+      "id": 562028,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Blackburn Rovers FC",
+      "away": "Birmingham City FC",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
     },
@@ -194,17 +205,6 @@
       "league": "Championship",
       "home": "Stoke City FC",
       "away": "Wrexham AFC",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562028,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Blackburn Rovers FC",
-      "away": "Birmingham City FC",
       "kickoff": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,

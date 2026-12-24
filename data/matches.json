@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:50:06.469875+00:00",
+  "updated_at": "2026-12-24T04:08:41.878826+00:00",
   "matches": [
     {
       "id": 567384,
@@ -35,6 +35,17 @@
       "away_goals": null
     },
     {
+      "id": 562026,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 560702,
       "competition": "PL",
       "league": "Premier League",
@@ -46,12 +57,23 @@
       "away_goals": null
     },
     {
-      "id": 562026,
+      "id": 560709,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562031,
       "competition": "ELC",
       "league": "Championship",
-      "home": "Sheffield United FC",
-      "away": "Middlesbrough FC",
-      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "kickoff": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
@@ -117,28 +139,6 @@
       "league": "Championship",
       "home": "Preston North End FC",
       "away": "Derby County FC",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 560709,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562031,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Queens Park Rangers FC",
-      "away": "Bristol City FC",
       "kickoff": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -563,22 +563,22 @@
       "away_goals": null
     },
     {
-      "id": 560718,
+      "id": 560714,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Chelsea FC",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
       "kickoff": "2026-12-30T20:15:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 560714,
+      "id": 560718,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Aston Villa FC",
-      "away": "Liverpool FC",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
       "kickoff": "2026-12-30T20:15:00Z",
       "status": "TIMED",
       "home_goals": null,

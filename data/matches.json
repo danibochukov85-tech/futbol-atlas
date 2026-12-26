@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:31:09.975266+00:00",
+  "updated_at": "2026-12-26T08:35:36.959459+00:00",
   "matches": [
     {
       "id": 562025,
@@ -30,6 +30,17 @@
       "home": "Sheffield United FC",
       "away": "Middlesbrough FC",
       "kickoff": "2026-12-26T12:30:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562027,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "kickoff": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
@@ -108,17 +119,6 @@
       "away": "AFC Bournemouth",
       "kickoff": "2026-12-26T15:00:00Z",
       "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562027,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Portsmouth FC",
-      "away": "Watford FC",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
     },
@@ -376,6 +376,17 @@
       "away_goals": null
     },
     {
+      "id": 562046,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "kickoff": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 562042,
       "competition": "ELC",
       "league": "Championship",
@@ -414,17 +425,6 @@
       "league": "Championship",
       "home": "Watford FC",
       "away": "Wolverhampton Wanderers FC",
-      "kickoff": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562046,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Middlesbrough FC",
-      "away": "Bolton Wanderers FC",
       "kickoff": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -541,22 +541,22 @@
       "away_goals": null
     },
     {
-      "id": 560718,
+      "id": 560714,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Chelsea FC",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
       "kickoff": "2026-12-30T20:15:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 560714,
+      "id": 560718,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Aston Villa FC",
-      "away": "Liverpool FC",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
       "kickoff": "2026-12-30T20:15:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -569,6 +569,17 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "kickoff": "2027-01-01T12:30:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562051,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Watford FC",
+      "away": "Queens Park Rangers FC",
+      "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
@@ -618,11 +629,11 @@
       "away_goals": null
     },
     {
-      "id": 562051,
+      "id": 562056,
       "competition": "ELC",
       "league": "Championship",
-      "home": "Watford FC",
-      "away": "Queens Park Rangers FC",
+      "home": "Norwich City FC",
+      "away": "Lincoln City FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -667,17 +678,6 @@
       "league": "Championship",
       "home": "Bristol City FC",
       "away": "West Ham United FC",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562056,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Norwich City FC",
-      "away": "Lincoln City FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,

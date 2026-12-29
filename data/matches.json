@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:17:52.164872+00:00",
+  "updated_at": "2026-12-29T08:36:03.246991+00:00",
   "matches": [
     {
       "id": 560706,
@@ -123,17 +123,6 @@
       "away_goals": null
     },
     {
-      "id": 562040,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Watford FC",
-      "away": "Wolverhampton Wanderers FC",
-      "kickoff": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 562046,
       "competition": "ELC",
       "league": "Championship",
@@ -172,6 +161,17 @@
       "league": "Championship",
       "home": "Millwall FC",
       "away": "Portsmouth FC",
+      "kickoff": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562040,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
       "kickoff": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -266,17 +266,6 @@
       "away_goals": null
     },
     {
-      "id": 560721,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "AFC Bournemouth",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560717,
       "competition": "PL",
       "league": "Premier League",
@@ -304,6 +293,17 @@
       "league": "Premier League",
       "home": "Newcastle United FC",
       "away": "Nottingham Forest FC",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560721,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
       "kickoff": "2026-12-30T19:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -365,28 +365,6 @@
       "away_goals": null
     },
     {
-      "id": 562050,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Southampton FC",
-      "away": "Cardiff City FC",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562060,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Bristol City FC",
-      "away": "West Ham United FC",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 562056,
       "competition": "ELC",
       "league": "Championship",
@@ -420,11 +398,22 @@
       "away_goals": null
     },
     {
-      "id": 562055,
+      "id": 562050,
       "competition": "ELC",
       "league": "Championship",
-      "home": "West Bromwich Albion FC",
-      "away": "Stoke City FC",
+      "home": "Southampton FC",
+      "away": "Cardiff City FC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562060,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -469,6 +458,17 @@
       "league": "Championship",
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562055,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "West Bromwich Albion FC",
+      "away": "Stoke City FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -684,17 +684,6 @@
       "away_goals": null
     },
     {
-      "id": 559588,
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
-      "kickoff": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 559590,
       "competition": "FL1",
       "league": "Ligue 1",
@@ -722,6 +711,17 @@
       "league": "Ligue 1",
       "home": "FC Lorient",
       "away": "AJ Auxerre",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 559588,
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
       "kickoff": "2027-01-02T20:00:00Z",
       "status": "TIMED",
       "home_goals": null,

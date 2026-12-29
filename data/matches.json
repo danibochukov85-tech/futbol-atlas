@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:42:03.534131+00:00",
+  "updated_at": "2026-12-29T04:37:51.098460+00:00",
   "matches": [
     {
       "id": 560706,
@@ -123,28 +123,6 @@
       "away_goals": null
     },
     {
-      "id": 562037,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "West Bromwich Albion FC",
-      "away": "Preston North End FC",
-      "kickoff": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562047,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Bristol City FC",
-      "away": "Stoke City FC",
-      "kickoff": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 562043,
       "competition": "ELC",
       "league": "Championship",
@@ -167,22 +145,22 @@
       "away_goals": null
     },
     {
-      "id": 562042,
+      "id": 562037,
       "competition": "ELC",
       "league": "Championship",
-      "home": "Norwich City FC",
-      "away": "Charlton Athletic FC",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
       "kickoff": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 562038,
+      "id": 562047,
       "competition": "ELC",
       "league": "Championship",
-      "home": "Derby County FC",
-      "away": "Sheffield United FC",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
       "kickoff": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -216,6 +194,28 @@
       "league": "Championship",
       "home": "Middlesbrough FC",
       "away": "Bolton Wanderers FC",
+      "kickoff": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562042,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "kickoff": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562038,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
       "kickoff": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -277,17 +277,6 @@
       "away_goals": null
     },
     {
-      "id": 560713,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Coventry City FC",
-      "away": "Brentford FC",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560715,
       "competition": "PL",
       "league": "Premier League",
@@ -321,12 +310,12 @@
       "away_goals": null
     },
     {
-      "id": 560718,
+      "id": 560713,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Chelsea FC",
-      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "kickoff": "2026-12-30T19:30:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
@@ -337,6 +326,17 @@
       "league": "Premier League",
       "home": "Aston Villa FC",
       "away": "Liverpool FC",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560718,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
       "kickoff": "2026-12-30T20:15:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -360,17 +360,6 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "kickoff": "2027-01-01T12:30:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562057,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Swansea City AFC",
-      "away": "Charlton Athletic FC",
-      "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
       "away_goals": null
@@ -414,6 +403,17 @@
       "league": "Championship",
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 562057,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Swansea City AFC",
+      "away": "Charlton Athletic FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -563,28 +563,6 @@
       "away_goals": null
     },
     {
-      "id": 560727,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Coventry City FC",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 560723,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Brentford FC",
-      "away": "Crystal Palace FC",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 560729,
       "competition": "PL",
       "league": "Premier League",
@@ -601,6 +579,28 @@
       "league": "Premier League",
       "home": "Arsenal FC",
       "away": "Ipswich Town FC",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560727,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560723,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Brentford FC",
+      "away": "Crystal Palace FC",
       "kickoff": "2027-01-02T15:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -673,17 +673,6 @@
       "away_goals": null
     },
     {
-      "id": 559590,
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "AS Monaco FC",
-      "away": "OGC Nice",
-      "kickoff": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 564805,
       "competition": "PD",
       "league": "Primera Division",
@@ -711,6 +700,17 @@
       "league": "Ligue 1",
       "home": "ES Troyes AC",
       "away": "Stade Rennais FC 1901",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 559590,
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "AS Monaco FC",
+      "away": "OGC Nice",
       "kickoff": "2027-01-02T20:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -761,17 +761,6 @@
       "away_goals": null
     },
     {
-      "id": 560728,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Newcastle United FC",
-      "kickoff": "2027-01-03T14:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
       "id": 559586,
       "competition": "FL1",
       "league": "Ligue 1",
@@ -788,6 +777,17 @@
       "league": "Serie A",
       "home": "Como 1907",
       "away": "US Lecce",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "id": 560728,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Chelsea FC",
+      "away": "Newcastle United FC",
       "kickoff": "2027-01-03T14:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -893,22 +893,22 @@
       "away_goals": null
     },
     {
-      "id": 559585,
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Racing Club de Lens",
-      "away": "Paris Saint-Germain FC",
+      "id": 558477,
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "Juventus FC",
       "kickoff": "2027-01-03T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 558477,
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "Bologna FC 1909",
-      "away": "Juventus FC",
+      "id": 559585,
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain FC",
       "kickoff": "2027-01-03T19:45:00Z",
       "status": "TIMED",
       "home_goals": null,

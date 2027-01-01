@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:44:47.791140+00:00",
+  "updated_at": "2027-01-01T03:45:56.798846+00:00",
   "matches": [
     {
       "id": 560715,
@@ -101,6 +101,17 @@
       "away_goals": null
     },
     {
+      "id": 562049,
+      "competition": "ELC",
+      "league": "Championship",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 562055,
       "competition": "ELC",
       "league": "Championship",
@@ -145,11 +156,11 @@
       "away_goals": null
     },
     {
-      "id": 562049,
+      "id": 562054,
       "competition": "ELC",
       "league": "Championship",
-      "home": "Middlesbrough FC",
-      "away": "Preston North End FC",
+      "home": "Birmingham City FC",
+      "away": "Portsmouth FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -194,17 +205,6 @@
       "league": "Championship",
       "home": "Wrexham AFC",
       "away": "Bolton Wanderers FC",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 562054,
-      "competition": "ELC",
-      "league": "Championship",
-      "home": "Birmingham City FC",
-      "away": "Portsmouth FC",
       "kickoff": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "home_goals": null,
@@ -299,6 +299,17 @@
       "away_goals": null
     },
     {
+      "id": 560727,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 560723,
       "competition": "PL",
       "league": "Premier League",
@@ -326,17 +337,6 @@
       "league": "Premier League",
       "home": "Arsenal FC",
       "away": "Ipswich Town FC",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 560727,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Coventry City FC",
       "kickoff": "2027-01-02T15:00:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -376,22 +376,22 @@
       "away_goals": null
     },
     {
-      "id": 564799,
-      "competition": "PD",
-      "league": "Primera Division",
-      "home": "Real Sociedad de Fútbol",
-      "away": "CA Osasuna",
+      "id": 560722,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa FC",
       "kickoff": "2027-01-02T17:30:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 560722,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa FC",
+      "id": 564799,
+      "competition": "PD",
+      "league": "Primera Division",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
       "kickoff": "2027-01-02T17:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -717,6 +717,17 @@
       "away_goals": null
     },
     {
+      "id": 560732,
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "status": "TIMED",
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
       "id": 560738,
       "competition": "PL",
       "league": "Premier League",
@@ -733,17 +744,6 @@
       "league": "Premier League",
       "home": "Nottingham Forest FC",
       "away": "Hull City AFC",
-      "kickoff": "2027-01-05T19:30:00Z",
-      "status": "TIMED",
-      "home_goals": null,
-      "away_goals": null
-    },
-    {
-      "id": 560732,
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Arsenal FC",
-      "away": "Brentford FC",
       "kickoff": "2027-01-05T19:30:00Z",
       "status": "TIMED",
       "home_goals": null,
@@ -838,22 +838,22 @@
       "away_goals": null
     },
     {
-      "id": 560741,
+      "id": 560737,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Coventry City FC",
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
       "kickoff": "2027-01-06T19:30:00Z",
       "status": "TIMED",
       "home_goals": null,
       "away_goals": null
     },
     {
-      "id": 560737,
+      "id": 560741,
       "competition": "PL",
       "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Tottenham Hotspur FC",
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
       "kickoff": "2027-01-06T19:30:00Z",
       "status": "TIMED",
       "home_goals": null,
